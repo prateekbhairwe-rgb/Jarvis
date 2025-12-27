@@ -1,0 +1,10 @@
+pyttsx3
+SpeechRecognition
+opencv-python
+mediapipe
+google-generativeai
+pyautogui
+Pillow
+psutil
+screen-brightness-control
+pyobjc
